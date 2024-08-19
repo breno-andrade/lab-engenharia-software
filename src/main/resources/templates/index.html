@@ -8,15 +8,25 @@
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://cdn.datatables.net/2.1.4/css/dataTables.bootstrap5.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
 
   <script defer src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script defer
           src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
   <script defer src="https://cdn.datatables.net/2.1.4/js/dataTables.js"></script>
   <script defer src="https://cdn.datatables.net/2.1.4/js/dataTables.bootstrap5.js"></script>
+  <script defer src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
   <script defer src="script.js"></script>
 
   <title>Document</title>
+
+  <style>
+      /* Remove o tracinho do dropdown */
+      .dropdown-toggle::after {
+          display: none;
+      }
+  </style>
+
 </head>
 <body>
 
@@ -37,7 +47,19 @@
     <td class="align-middle">joao.silva@example.com</td>
     <td class="align-middle">(11) 98765-4321</td>
     <td class="text-center align-middle">
-      <button type="button" class="btn btn-outline-secondary">Secondary</button>
+      <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+            <path fill="#FFFFFF" d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+          </svg>
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+          <li><a class="dropdown-item" href="#">Visualizar</a></li>
+          <li><a class="dropdown-item" href="#">Editar</a></li>
+          <li><a class="dropdown-item" href="#">Novo Cartão</a></li>
+          <li><a class="dropdown-item" href="#">Novo Endereço</a></li>
+        </ul>
+      </div>
     </td>
   </tr>
   </tbody>
