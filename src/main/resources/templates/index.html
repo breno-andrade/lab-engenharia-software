@@ -12,7 +12,8 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
 
   <script defer src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  <script defer
+          src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
   <script defer src="https://cdn.datatables.net/2.1.4/js/dataTables.js"></script>
   <script defer src="https://cdn.datatables.net/2.1.4/js/dataTables.bootstrap5.js"></script>
   <script defer src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
@@ -36,7 +37,8 @@
   <!-- Navbar com botão que abre a sidebar -->
   <nav class="navbar navbar-light bg-light">
     <div class="container-fluid">
-      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSidebar" aria-controls="offcanvasSidebar" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSidebar"
+              aria-controls="offcanvasSidebar" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
     </div>
@@ -46,7 +48,8 @@
 <main class="container mt-4">
   <div class="d-flex justify-content-between align-items-center mb-3">
     <h1 class="mb-0">Clientes</h1>
-    <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasLeft" aria-controls="offcanvasLeft">
+    <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasLeft"
+            aria-controls="offcanvasLeft">
       Novo Cliente
     </button>
   </div>
@@ -63,22 +66,2682 @@
     </thead>
     <tbody>
     <tr>
+      <td class="align-middle">Aana Almeida Amélia</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">aana.amelia@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
       <td class="align-middle">João da Silva</td>
       <td class="align-middle">123.456.789-00</td>
       <td class="align-middle">joao.silva@example.com</td>
       <td class="align-middle">(11) 98765-4321</td>
       <td class="text-center align-middle">
         <div class="dropdown">
-          <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
             <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
-              <path fill="#FFFFFF" d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
             </svg>
           </button>
           <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
-            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver Detalhes</a></li>
-            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a></li>
-            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard" aria-controls="offcanvasNewCard">Novo Cartão</a></li>
-            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress" aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr> <tr>
+      <td class="align-middle">João da Silva</td>
+      <td class="align-middle">123.456.789-00</td>
+      <td class="align-middle">joao.silva@example.com</td>
+      <td class="align-middle">(11) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Maria Oliveira</td>
+      <td class="align-middle">987.654.321-00</td>
+      <td class="align-middle">maria.oliveira@example.com</td>
+      <td class="align-middle">(21) 99876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Carlos Pereira</td>
+      <td class="align-middle">654.321.987-00</td>
+      <td class="align-middle">carlos.pereira@example.com</td>
+      <td class="align-middle">(31) 99765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Ana Souza</td>
+      <td class="align-middle">321.654.987-00</td>
+      <td class="align-middle">ana.souza@example.com</td>
+      <td class="align-middle">(41) 99654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Lucas Lima</td>
+      <td class="align-middle">789.123.456-00</td>
+      <td class="align-middle">lucas.lima@example.com</td>
+      <td class="align-middle">(51) 99543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Fernanda Costa</td>
+      <td class="align-middle">132.465.798-00</td>
+      <td class="align-middle">fernanda.costa@example.com</td>
+      <td class="align-middle">(61) 99432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Gabriel Martins</td>
+      <td class="align-middle">465.798.132-00</td>
+      <td class="align-middle">gabriel.martins@example.com</td>
+      <td class="align-middle">(71) 99321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Isabela Rodrigues</td>
+      <td class="align-middle">798.132.465-00</td>
+      <td class="align-middle">isabela.rodrigues@example.com</td>
+      <td class="align-middle">(81) 99210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Pedro Souza</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">pedro.souza@example.com</td>
+      <td class="align-middle">(91) 99109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Julia Almeida</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">julia.almeida@example.com</td>
+      <td class="align-middle">(81) 99098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Rafael Lima</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">rafael.lima@example.com</td>
+      <td class="align-middle">(71) 98987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Patricia Dias</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">patricia.dias@example.com</td>
+      <td class="align-middle">(61) 98876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Tiago Nogueira</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">tiago.nogueira@example.com</td>
+      <td class="align-middle">(51) 98765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Carla Fernandes</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">carla.fernandes@example.com</td>
+      <td class="align-middle">(41) 98654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Bruno Mendes</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">bruno.mendes@example.com</td>
+      <td class="align-middle">(31) 98543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Mariana Alves</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">mariana.alves@example.com</td>
+      <td class="align-middle">(21) 98432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Felipe Teixeira</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">felipe.teixeira@example.com</td>
+      <td class="align-middle">(11) 98321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Laura Carvalho</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">laura.carvalho@example.com</td>
+      <td class="align-middle">(81) 98210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">André Ramos</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">andre.ramos@example.com</td>
+      <td class="align-middle">(71) 98109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Alice Costa</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">alice.costa@example.com</td>
+      <td class="align-middle">(61) 98098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Henrique Pinto</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">henrique.pinto@example.com</td>
+      <td class="align-middle">(51) 97987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Juliana Ferreira</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">juliana.ferreira@example.com</td>
+      <td class="align-middle">(41) 97876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Rodrigo Melo</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">rodrigo.melo@example.com</td>
+      <td class="align-middle">(31) 97765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Camila Duarte</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">camila.duarte@example.com</td>
+      <td class="align-middle">(21) 97654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Eduardo Silva</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">eduardo.silva@example.com</td>
+      <td class="align-middle">(11) 97543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Beatriz Gomes</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">beatriz.gomes@example.com</td>
+      <td class="align-middle">(81) 97432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Daniel Santos</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">daniel.santos@example.com</td>
+      <td class="align-middle">(71) 97321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Vanessa Araújo</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">vanessa.araujo@example.com</td>
+      <td class="align-middle">(61) 97210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Fábio Almeida</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">fabio.almeida@example.com</td>
+      <td class="align-middle">(51) 97109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Luciana Correia</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">luciana.correia@example.com</td>
+      <td class="align-middle">(41) 97098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Ricardo Barros</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">ricardo.barros@example.com</td>
+      <td class="align-middle">(31) 96987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Paula Lima</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">paula.lima@example.com</td>
+      <td class="align-middle">(21) 96876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Marcos Rocha</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">marcos.rocha@example.com</td>
+      <td class="align-middle">(11) 96765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Renata Fonseca</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">renata.fonseca@example.com</td>
+      <td class="align-middle">(81) 96654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Rafael Oliveira</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">rafael.oliveira@example.com</td>
+      <td class="align-middle">(71) 96543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Sabrina Cardoso</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">sabrina.cardoso@example.com</td>
+      <td class="align-middle">(61) 96432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Vitor Borges</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">vitor.borges@example.com</td>
+      <td class="align-middle">(51) 96321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Marcela Antunes</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">marcela.antunes@example.com</td>
+      <td class="align-middle">(41) 96210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Douglas Vieira</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">douglas.vieira@example.com</td>
+      <td class="align-middle">(31) 96109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Tânia Mendes</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">tania.mendes@example.com</td>
+      <td class="align-middle">(21) 96098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Leandro Figueiredo</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leandro.figueiredo@example.com</td>
+      <td class="align-middle">(11) 95987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Amanda Ribeiro</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">amanda.ribeiro@example.com</td>
+      <td class="align-middle">(81) 95876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Gustavo Nascimento</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">gustavo.nascimento@example.com</td>
+      <td class="align-middle">(71) 95765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Joana Reis</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">joana.reis@example.com</td>
+      <td class="align-middle">(61) 95654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Rodrigo Amaral</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">rodrigo.amaral@example.com</td>
+      <td class="align-middle">(51) 95543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Simone Cavalcanti</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">simone.cavalcanti@example.com</td>
+      <td class="align-middle">(41) 95432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Maurício Cunha</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">mauricio.cunha@example.com</td>
+      <td class="align-middle">(31) 95321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Carolina Mattos</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">carolina.mattos@example.com</td>
+      <td class="align-middle">(21) 95210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Flávio Ribeiro</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">flavio.ribeiro@example.com</td>
+      <td class="align-middle">(11) 95109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Tatiana Pires</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">tatiana.pires@example.com</td>
+      <td class="align-middle">(81) 95098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Eduardo Martins</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">eduardo.martins@example.com</td>
+      <td class="align-middle">(71) 94987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Helena Pereira</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">helena.pereira@example.com</td>
+      <td class="align-middle">(61) 94876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Thiago Freitas</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">thiago.freitas@example.com</td>
+      <td class="align-middle">(51) 94765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Clarice Andrade</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">clarice.andrade@example.com</td>
+      <td class="align-middle">(41) 94654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Paulo Moreira</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">paulo.moreira@example.com</td>
+      <td class="align-middle">(31) 94543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Daniela Silva</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">daniela.silva@example.com</td>
+      <td class="align-middle">(21) 94432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Bruno Fernandes</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">bruno.fernandes@example.com</td>
+      <td class="align-middle">(11) 94321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Roberta Castro</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">roberta.castro@example.com</td>
+      <td class="align-middle">(81) 94210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Sandro Rocha</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">sandro.rocha@example.com</td>
+      <td class="align-middle">(71) 94109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Cristina Barbosa</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">cristina.barbosa@example.com</td>
+      <td class="align-middle">(61) 94098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Vinícius Silva</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">vinicius.silva@example.com</td>
+      <td class="align-middle">(51) 93987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Amanda Souza</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">amanda.souza@example.com</td>
+      <td class="align-middle">(41) 93876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Felipe Santos</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">felipe.santos@example.com</td>
+      <td class="align-middle">(31) 93765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Natália Ramos</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">natalia.ramos@example.com</td>
+      <td class="align-middle">(21) 93654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">César Oliveira</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">cesar.oliveira@example.com</td>
+      <td class="align-middle">(11) 93543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Elaine Fernandes</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">elaine.fernandes@example.com</td>
+      <td class="align-middle">(81) 93432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Júlio Costa</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">julio.costa@example.com</td>
+      <td class="align-middle">(71) 93321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Fabiana Nogueira</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">fabiana.nogueira@example.com</td>
+      <td class="align-middle">(61) 93210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Diego Moreira</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">diego.moreira@example.com</td>
+      <td class="align-middle">(51) 93109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Tatiane Lima</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">tatiane.lima@example.com</td>
+      <td class="align-middle">(41) 93098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Fernando Gonçalves</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">fernando.goncalves@example.com</td>
+      <td class="align-middle">(31) 92987-6543</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Daniela Costa</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">daniela.costa@example.com</td>
+      <td class="align-middle">(21) 92876-5432</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Fabrício Sousa</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">fabricio.sousa@example.com</td>
+      <td class="align-middle">(11) 92765-4321</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Larissa Martins</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">larissa.martins@example.com</td>
+      <td class="align-middle">(81) 92654-3210</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Renato Carvalho</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">renato.carvalho@example.com</td>
+      <td class="align-middle">(71) 92543-2109</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Priscila Ferreira</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">priscila.ferreira@example.com</td>
+      <td class="align-middle">(61) 92432-1098</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr><tr>
+      <td class="align-middle">Leonardo Medeiros</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">leonardo.medeiros@example.com</td>
+      <td class="align-middle">(51) 92321-0987</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Aline Barbosa</td>
+      <td class="align-middle">231.546.879-00</td>
+      <td class="align-middle">aline.barbosa@example.com</td>
+      <td class="align-middle">(41) 92210-9876</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Gustavo Alves</td>
+      <td class="align-middle">879.231.546-00</td>
+      <td class="align-middle">gustavo.alves@example.com</td>
+      <td class="align-middle">(31) 92109-8765</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td class="align-middle">Jéssica Rocha</td>
+      <td class="align-middle">546.879.231-00</td>
+      <td class="align-middle">jessica.rocha@example.com</td>
+      <td class="align-middle">(21) 92098-7654</td>
+      <td class="text-center align-middle">
+        <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1.2em" height="1.2em" viewBox="0 0 24 24">
+              <path fill="#FFFFFF"
+                    d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0-6a2 2 0 1 0 4 0a2 2 0 0 0-4 0m0 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/>
+            </svg>
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver
+              Detalhes</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a>
+            </li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard"
+                   aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress"
+                   aria-controls="offcanvasNewCard">Novo Endereço</a></li>
           </ul>
         </div>
       </td>
@@ -674,11 +3337,11 @@
     <div class="row">
       <div class="col">
         <label for="inputFirstName" class="form-label">Nome</label>
-        <input id="inputFirstName" type="text" class="form-control" placeholder="First name" aria-label="First name">
+        <input id="inputFirstName" type="text" class="form-control" placeholder="Primeiro nome" aria-label="Primeiro nome">
       </div>
       <div class="col">
         <label for="inputLastName" class="form-label">Sobrenome</label>
-        <input id="inputLastName" type="text" class="form-control" placeholder="Last name" aria-label="Last name">
+        <input id="inputLastName" type="text" class="form-control" placeholder="Sobrenome" aria-label="Sobrenome">
       </div>
     </div>
     <div class="mb-3">
