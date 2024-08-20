@@ -20,7 +20,7 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
   <script defer src="script.js"></script>
 
-  <title>Document</title>
+  <title>Clientes</title>
 
   <style>
       /* Remove o tracinho do dropdown */
@@ -43,21 +43,6 @@
   </nav>
 </header>
 
-<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSidebar" aria-labelledby="offcanvasSidebarLabel">
-  <div class="offcanvas-header">
-    <h5 class="offcanvas-title" id="offcanvasSidebarLabel">Menu de Navegação</h5>
-    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-  </div>
-  <div>
-    <div class="list-group">
-      <a href="#" class="list-group-item list-group-item-action">Dashboard</a>
-      <a href="#" class="list-group-item list-group-item-action">Perfil</a>
-      <a href="#" class="list-group-item list-group-item-action">Configurações</a>
-      <a href="#" class="list-group-item list-group-item-action">Sair</a>
-    </div>
-  </div>
-</div>
-
 <main class="container mt-4">
   <div class="d-flex justify-content-between align-items-center mb-3">
     <h1 class="mb-0">Clientes</h1>
@@ -65,98 +50,6 @@
       Novo Cliente
     </button>
   </div>
-
-  <!-- Offcanvas -->
-  <!-- Primeiro Offcanvas -->
-  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasLeft" aria-labelledby="offcanvasLeftLabel">
-    <div class="offcanvas-header">
-      <h5 class="offcanvas-title" id="offcanvasLeftLabel">Cadastro de Cliente</h5>
-      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-    </div>
-    <div class="offcanvas-body">
-      <div class="row">
-        <div class="col">
-          <label for="inputFirstName" class="form-label">Nome</label>
-          <input id="inputFirstName" type="text" class="form-control" placeholder="First name" aria-label="First name">
-        </div>
-        <div class="col">
-          <label for="inputLastName" class="form-label">Sobrenome</label>
-          <input id="inputLastName" type="text" class="form-control" placeholder="Last name" aria-label="Last name">
-        </div>
-      </div>
-      <div class="mb-3">
-        <label for="inputBirthday" class="form-label">Data de Aniversário</label>
-        <input type="text" id="inputBirthday" class="form-control" placeholder="dd/mm/yyyy">
-      </div>
-      <div class="mb-3">
-        <label for="inputGender" class="form-label">Genêro</label>
-        <select id="inputGender" class="form-select" aria-label="Selecione seu genêro">
-          <option selected>Selecione seu genêro</option>
-          <option value="1">Masculino</option>
-          <option value="2">Feminino</option>
-        </select>
-      </div>
-      <div class="mb-3">
-        <label for="inputCPF" class="form-label">CPF</label>
-        <input type="text" id="inputCPF" class="form-control" placeholder="000.000.000-00">
-      </div>
-      <div class="mb-3">
-        <label class="form-label">Telefone</label>
-        <select class="form-select inputPhoneType" aria-label="Tipo de Telefone">
-          <option selected>Selecione o tipo do telefone</option>
-          <option value="1">Fixo</option>
-          <option value="2">Celular</option>
-        </select>
-        <!-- Input oculto inicialmente -->
-        <input type="text" id="inputTelephone" class="form-control mt-3 d-none" placeholder="(00) 00000-0000">
-      </div>
-      <div class="row mt-4">
-        <div class="col">
-          <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
-        </div>
-        <div class="col">
-          <button class="btn btn-primary w-100" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasStageTwo" aria-controls="offcanvasStageTwo">
-            Prosseguir
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Segundo Offcanvas -->
-  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasStageTwo" aria-labelledby="offcanvasStageTwoLabel">
-    <div class="offcanvas-header">
-      <h5 class="offcanvas-title" id="offcanvasStageTwoLabel">Informações de Contato</h5>
-      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-    </div>
-    <div class="offcanvas-body">
-      <div class="mb-3">
-        <label for="inputEmail" class="form-label">E-mail</label>
-        <input type="email" id="inputEmail" class="form-control" placeholder="seuemail@exemplo.com">
-      </div>
-      <div class="mb-3">
-        <label for="inputPassword" class="form-label">Senha</label>
-        <input type="password" id="inputPassword" class="form-control" placeholder="Digite sua senha">
-      </div>
-      <div class="mb-3">
-        <label for="inputConfirmPassword" class="form-label">Confirme a Senha</label>
-        <input type="password" id="inputConfirmPassword" class="form-control" placeholder="Confirme sua senha">
-      </div>
-      <div class="mb-3">
-        <label for="inputAddress" class="form-label">Endereço</label>
-        <input type="text" id="inputAddress" class="form-control" placeholder="Rua, número, bairro">
-      </div>
-      <div class="row mt-4">
-        <div class="col">
-          <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
-        </div>
-        <div class="col">
-          <button class="btn btn-success w-100" type="button">Finalizar Cadastro</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
 
   <table id="clientesTable" class="table table-striped" style="width:100%">
     <thead>
@@ -182,10 +75,10 @@
             </svg>
           </button>
           <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
-            <li><a class="dropdown-item" href="#">Visualizar</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver Detalhes</a></li>
             <li><a class="dropdown-item" href="#">Editar</a></li>
-            <li><a class="dropdown-item" href="#">Novo Cartão</a></li>
-            <li><a class="dropdown-item" href="#">Novo Endereço</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard" aria-controls="offcanvasNewCard">Novo Cartão</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress" aria-controls="offcanvasNewCard">Novo Endereço</a></li>
           </ul>
         </div>
       </td>
@@ -201,6 +94,563 @@
     </tr>
     </tfoot>
   </table>
+
 </main>
+
+<!-- Modal para Ver Detalhes (XL) -->
+<div class="modal fade" id="itemDetailsModal" tabindex="-1" aria-labelledby="itemDetailsModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="itemDetailsModalLabel">Detalhes do Cliente</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+
+        <!-- Seção de Informações Pessoais -->
+        <h5 class="mb-3">Informações Pessoais</h5>
+        <div class="row">
+          <div class="col-md-4">
+            <p><strong>Nome:</strong> João da Silva</p>
+          </div>
+          <div class="col-md-4">
+            <p><strong>Data de Nascimento:</strong> 01/01/1980</p>
+          </div>
+          <div class="col-md-4">
+            <p><strong>Gênero:</strong> Masculino</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <p><strong>CPF:</strong> 123.456.789-00</p>
+          </div>
+          <div class="col-md-4">
+            <p><strong>Telefone:</strong> (Celular) (11) 98765-4321</p>
+          </div>
+          <div class="col-md-4">
+            <p><strong>E-mail:</strong> joao.silva@example.com</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <p><strong>Senha:</strong> ********</p>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- Seção de Endereços -->
+        <h5 class="mb-3">Endereços</h5>
+        <div class="accordion" id="accordionAddresses">
+          <!-- Endereço 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                Endereço 1 - Casa
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionAddresses">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-4">
+                    <p><strong>Tipo de Residência:</strong> Casa</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Tipo Logradouro:</strong> Rua</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Logradouro:</strong> Rua das Flores</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-4">
+                    <p><strong>Número:</strong> 123</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Bairro:</strong> Centro</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>CEP:</strong> 12345-678</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-4">
+                    <p><strong>Cidade:</strong> São Paulo</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Estado:</strong> SP</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>País:</strong> Brasil</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-12">
+                    <p><strong>Observações:</strong> Casa com portão verde.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Endereço 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Endereço 2 - Trabalho
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionAddresses">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-4">
+                    <p><strong>Tipo de Residência:</strong> Apartamento</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Tipo Logradouro:</strong> Avenida</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Logradouro:</strong> Av. Paulista</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-4">
+                    <p><strong>Número:</strong> 1000</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Bairro:</strong> Bela Vista</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>CEP:</strong> 01310-100</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-4">
+                    <p><strong>Cidade:</strong> São Paulo</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>Estado:</strong> SP</p>
+                  </div>
+                  <div class="col-md-4">
+                    <p><strong>País:</strong> Brasil</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-12">
+                    <p><strong>Observações:</strong> Prédio comercial, 10º andar.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- Seção de Cartões -->
+        <h5 class="mb-3">Cartões de Crédito</h5>
+        <div class="accordion" id="accordionCards">
+          <!-- Cartão 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingCardOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCardOne" aria-expanded="true" aria-controls="collapseCardOne">
+                Cartão 1 - Visa
+              </button>
+            </h2>
+            <div id="collapseCardOne" class="accordion-collapse collapse" aria-labelledby="headingCardOne" data-bs-parent="#accordionCards">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-6">
+                    <p><strong>Nº do Cartão:</strong> 4111 1111 1111 1111</p>
+                  </div>
+                  <div class="col-md-6">
+                    <p><strong>Nome Impresso:</strong> João da Silva</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <p><strong>Bandeira:</strong> Visa</p>
+                  </div>
+                  <div class="col-md-6">
+                    <p><strong>Código de Segurança (CVC):</strong> 123</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cartão 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingCardTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCardTwo" aria-expanded="false" aria-controls="collapseCardTwo">
+                Cartão 2 - MasterCard
+              </button>
+            </h2>
+            <div id="collapseCardTwo" class="accordion-collapse collapse" aria-labelledby="headingCardTwo" data-bs-parent="#accordionCards">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-6">
+                    <p><strong>Nº do Cartão:</strong> 5500 0000 0000 0004</p>
+                  </div>
+                  <div class="col-md-6">
+                    <p><strong>Nome Impresso:</strong> João da Silva</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <p><strong>Bandeira:</strong> MasterCard</p>
+                  </div>
+                  <div class="col-md-6">
+                    <p><strong>Código de Segurança (CVC):</strong> 456</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas para Menu Lateral -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSidebar" aria-labelledby="offcanvasSidebarLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasSidebarLabel">Menu de Navegação</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div>
+    <div class="list-group">
+      <a href="#" class="list-group-item list-group-item-action">Dashboard</a>
+      <a href="#" class="list-group-item list-group-item-action">Perfil</a>
+      <a href="#" class="list-group-item list-group-item-action">Configurações</a>
+      <a href="#" class="list-group-item list-group-item-action">Sair</a>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas para Cadastrar Cliente -->
+<!-- Offcanvas Primeira Etapa -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasLeft" aria-labelledby="offcanvasLeftLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasLeftLabel">Cadastro de Cliente</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="row">
+      <div class="col">
+        <label for="inputFirstName" class="form-label">Nome</label>
+        <input id="inputFirstName" type="text" class="form-control" placeholder="First name" aria-label="First name">
+      </div>
+      <div class="col">
+        <label for="inputLastName" class="form-label">Sobrenome</label>
+        <input id="inputLastName" type="text" class="form-control" placeholder="Last name" aria-label="Last name">
+      </div>
+    </div>
+    <div class="mb-3">
+      <label for="inputBirthday" class="form-label">Data de Aniversário</label>
+      <input type="text" id="inputBirthday" class="form-control" placeholder="dd/mm/yyyy">
+    </div>
+    <div class="mb-3">
+      <label for="inputGender" class="form-label">Genêro</label>
+      <select id="inputGender" class="form-select" aria-label="Selecione seu genêro">
+        <option selected>Selecione seu genêro</option>
+        <option value="1">Masculino</option>
+        <option value="2">Feminino</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label for="inputCPF" class="form-label">CPF</label>
+      <input type="text" id="inputCPF" class="form-control" placeholder="000.000.000-00">
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Telefone</label>
+      <select class="form-select inputPhoneType" aria-label="Tipo de Telefone">
+        <option selected>Selecione o tipo do telefone</option>
+        <option value="1">Fixo</option>
+        <option value="2">Celular</option>
+      </select>
+      <!-- Input oculto inicialmente -->
+      <input type="text" id="inputTelephone" class="form-control mt-3 d-none" placeholder="(00) 00000-0000">
+    </div>
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
+      </div>
+      <div class="col">
+        <button class="btn btn-primary w-100" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasStageTwo" aria-controls="offcanvasStageTwo">
+          Prosseguir
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas Segunda Etapa -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasStageTwo" aria-labelledby="offcanvasStageTwoLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasStageTwoLabel">Informações de Contato</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="mb-3">
+      <label for="inputEmail" class="form-label">E-mail</label>
+      <input type="email" id="inputEmail" class="form-control" placeholder="seuemail@exemplo.com">
+    </div>
+    <div class="mb-3">
+      <label for="inputPassword" class="form-label">Senha</label>
+      <input type="password" id="inputPassword" class="form-control" placeholder="Digite sua senha">
+    </div>
+    <div class="mb-3">
+      <label for="inputConfirmPassword" class="form-label">Confirme a Senha</label>
+      <input type="password" id="inputConfirmPassword" class="form-control" placeholder="Confirme sua senha">
+    </div>
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
+      </div>
+      <div class="col">
+        <button class="btn btn-primary w-100" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasStageTree" aria-controls="offcanvasStageTwo">
+          Prosseguir
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas Terceira Etapa -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasStageTree" aria-labelledby="offcanvasNewAddressLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasStageTreeLabel">Novo Endereço de Entrega</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="mb-3">
+      <label for="addressName" class="form-label">Nome do Endereço</label>
+      <input type="text" class="form-control" placeholder="Ex: Casa, Trabalho, etc.">
+    </div>
+    <div class="mb-3">
+      <label for="residenceType" class="form-label">Tipo de Residência</label>
+      <select class="form-select" aria-label="Tipo de Residência">
+        <option selected>Selecione o tipo</option>
+        <option value="Casa">Casa</option>
+        <option value="Apartamento">Apartamento</option>
+        <option value="Outros">Outros</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label for="addressType" class="form-label">Tipo de Logradouro</label>
+      <input type="text" class="form-control" placeholder="Ex: Rua, Avenida, etc.">
+    </div>
+    <div class="mb-3">
+      <label for="street" class="form-label">Logradouro</label>
+      <input type="text" class="form-control" placeholder="Nome da rua">
+    </div>
+    <div class="mb-3">
+      <label for="number" class="form-label">Número</label>
+      <input type="text" class="form-control" placeholder="Número">
+    </div>
+    <div class="mb-3">
+      <label for="neighborhood" class="form-label">Bairro</label>
+      <input type="text" class="form-control" placeholder="Nome do bairro">
+    </div>
+    <div class="mb-3">
+      <label for="zipcode" class="form-label">CEP</label>
+      <input type="text" class="form-control" placeholder="00000-000">
+    </div>
+    <div class="mb-3">
+      <label for="city" class="form-label">Cidade</label>
+      <input type="text" class="form-control" placeholder="Nome da cidade">
+    </div>
+    <div class="mb-3">
+      <label for="state" class="form-label">Estado</label>
+      <input type="text" class="form-control" placeholder="Estado">
+    </div>
+    <div class="mb-3">
+      <label for="country" class="form-label">País</label>
+      <input type="text" class="form-control" placeholder="País">
+    </div>
+    <div class="mb-3">
+      <label for="observations" class="form-label">Observações (Opcional)</label>
+      <textarea  class="form-control" rows="3" placeholder="Informações adicionais"></textarea>
+    </div>
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
+      </div>
+      <div class="col">
+        <button class="btn btn-primary w-100" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCardStageFour" aria-controls="offcanvasStageTwo">
+          Prosseguir
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas Quarta Etapa -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNewCardStageFour" aria-labelledby="offcanvasNewCardLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Cadastrar Novo Cartão de Crédito</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="mb-3">
+      <label for="cardNumber" class="form-label">Número do Cartão</label>
+      <input type="text" class="form-control" placeholder="0000 0000 0000 0000">
+    </div>
+    <div class="mb-3">
+      <label for="cardName" class="form-label">Nome Impresso no Cartão</label>
+      <input type="text" class="form-control" placeholder="Nome impresso no cartão">
+    </div>
+    <div class="mb-3">
+      <label for="cardBrand" class="form-label">Bandeira do Cartão</label>
+      <select class="form-select" aria-label="Selecione a bandeira do cartão">
+        <option selected>Selecione a bandeira</option>
+        <option value="visa">Visa</option>
+        <option value="mastercard">MasterCard</option>
+        <option value="amex">American Express</option>
+        <option value="elo">Elo</option>
+        <!-- Adicionar outras bandeiras conforme necessário -->
+      </select>
+    </div>
+    <div class="mb-3">
+      <label for="cardCVC" class="form-label">Código de Segurança (CVC)</label>
+      <input type="text" class="form-control" placeholder="123">
+    </div>
+    <div class="form-check mb-3">
+      <input class="form-check-input" type="checkbox" value="">
+      <label class="form-check-label" for="defaultCard">
+        Marcar como cartão preferencial
+      </label>
+    </div>
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
+      </div>
+      <div class="col">
+        <button class="btn btn-primary w-100" type="button">Finalizar</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Fim do fluxo de cadastro -->
+
+<!-- Offcanvas para Novo Endereço -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNewAddress" aria-labelledby="offcanvasNewAddressLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasNewAddressLabel">Novo Endereço de Entrega</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="mb-3">
+      <label for="addressName" class="form-label">Nome do Endereço</label>
+      <input type="text" id="addressName" class="form-control" placeholder="Ex: Casa, Trabalho, etc.">
+    </div>
+    <div class="mb-3">
+      <label for="residenceType" class="form-label">Tipo de Residência</label>
+      <select id="residenceType" class="form-select" aria-label="Tipo de Residência">
+        <option selected>Selecione o tipo</option>
+        <option value="Casa">Casa</option>
+        <option value="Apartamento">Apartamento</option>
+        <option value="Outros">Outros</option>
+      </select>
+    </div>
+    <div class="mb-3">
+      <label for="addressType" class="form-label">Tipo de Logradouro</label>
+      <input type="text" id="addressType" class="form-control" placeholder="Ex: Rua, Avenida, etc.">
+    </div>
+    <div class="mb-3">
+      <label for="street" class="form-label">Logradouro</label>
+      <input type="text" id="street" class="form-control" placeholder="Nome da rua">
+    </div>
+    <div class="mb-3">
+      <label for="number" class="form-label">Número</label>
+      <input type="text" id="number" class="form-control" placeholder="Número">
+    </div>
+    <div class="mb-3">
+      <label for="neighborhood" class="form-label">Bairro</label>
+      <input type="text" id="neighborhood" class="form-control" placeholder="Nome do bairro">
+    </div>
+    <div class="mb-3">
+      <label for="zipcode" class="form-label">CEP</label>
+      <input type="text" id="zipcode" class="form-control" placeholder="00000-000">
+    </div>
+    <div class="mb-3">
+      <label for="city" class="form-label">Cidade</label>
+      <input type="text" id="city" class="form-control" placeholder="Nome da cidade">
+    </div>
+    <div class="mb-3">
+      <label for="state" class="form-label">Estado</label>
+      <input type="text" id="state" class="form-control" placeholder="Estado">
+    </div>
+    <div class="mb-3">
+      <label for="country" class="form-label">País</label>
+      <input type="text" id="country" class="form-control" placeholder="País">
+    </div>
+    <div class="mb-3">
+      <label for="observations" class="form-label">Observações (Opcional)</label>
+      <textarea id="observations" class="form-control" rows="3" placeholder="Informações adicionais"></textarea>
+    </div>
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
+      </div>
+      <div class="col">
+        <button class="btn btn-primary w-100" type="button">Salvar Endereço</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Offcanvas para Novo Cartão -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNewCard" aria-labelledby="offcanvasNewCardLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasNewCardLabel">Cadastrar Novo Cartão de Crédito</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div class="mb-3">
+      <label for="cardNumber" class="form-label">Número do Cartão</label>
+      <input type="text" id="cardNumber" class="form-control" placeholder="0000 0000 0000 0000">
+    </div>
+    <div class="mb-3">
+      <label for="cardName" class="form-label">Nome Impresso no Cartão</label>
+      <input type="text" id="cardName" class="form-control" placeholder="Nome impresso no cartão">
+    </div>
+    <div class="mb-3">
+      <label for="cardBrand" class="form-label">Bandeira do Cartão</label>
+      <select id="cardBrand" class="form-select" aria-label="Selecione a bandeira do cartão">
+        <option selected>Selecione a bandeira</option>
+        <option value="visa">Visa</option>
+        <option value="mastercard">MasterCard</option>
+        <option value="amex">American Express</option>
+        <option value="elo">Elo</option>
+        <!-- Adicionar outras bandeiras conforme necessário -->
+      </select>
+    </div>
+    <div class="mb-3">
+      <label for="cardCVC" class="form-label">Código de Segurança (CVC)</label>
+      <input type="text" id="cardCVC" class="form-control" placeholder="123">
+    </div>
+    <div class="form-check mb-3">
+      <input class="form-check-input" type="checkbox" value="" id="defaultCard">
+      <label class="form-check-label" for="defaultCard">
+        Marcar como cartão preferencial
+      </label>
+    </div>
+    <div class="row mt-4">
+      <div class="col">
+        <button class="btn btn-secondary w-100" type="button" data-bs-dismiss="offcanvas">Cancelar</button>
+      </div>
+      <div class="col">
+        <button class="btn btn-primary w-100" type="button">Salvar Cartão</button>
+      </div>
+    </div>
+  </div>
+</div>
 </body>
 </html>
