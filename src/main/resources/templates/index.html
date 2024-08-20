@@ -76,7 +76,7 @@
           </button>
           <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
             <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#itemDetailsModal">Ver Detalhes</a></li>
-            <li><a class="dropdown-item" href="#">Editar</a></li>
+            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#editClientModal">Editar</a></li>
             <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewCard" aria-controls="offcanvasNewCard">Novo Cartão</a></li>
             <li><a class="dropdown-item" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNewAddress" aria-controls="offcanvasNewCard">Novo Endereço</a></li>
           </ul>
@@ -312,6 +312,336 @@
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal para Edição de Informações do Cliente (XL) -->
+<div class="modal fade" id="editClientModal" tabindex="-1" aria-labelledby="editClientModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="editClientModalLabel">Editar Informações do Cliente</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+
+        <!-- Seção de Informações Pessoais -->
+        <h5 class="mb-3">Informações Pessoais</h5>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editName" class="form-label">Nome</label>
+              <input type="text" class="form-control" id="editName" value="João da Silva">
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editBirthday" class="form-label">Data de Nascimento</label>
+              <input type="text" class="form-control" id="editBirthday" value="01/01/1980">
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editGender" class="form-label">Gênero</label>
+              <select class="form-select" id="editGender">
+                <option selected>Masculino</option>
+                <option value="Feminino">Feminino</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editCPF" class="form-label">CPF</label>
+              <input type="text" class="form-control" id="editCPF" value="123.456.789-00">
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editPhone" class="form-label">Telefone</label>
+              <input type="text" class="form-control" id="editPhone" value="(11) 98765-4321">
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editEmail" class="form-label">E-mail</label>
+              <input type="email" class="form-control" id="editEmail" value="joao.silva@example.com">
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="mb-3">
+              <label for="editPassword" class="form-label">Senha</label>
+              <input type="password" class="form-control" id="editPassword" placeholder="********">
+            </div>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- Seção de Endereços -->
+        <h5 class="mb-3">Endereços</h5>
+        <div class="accordion" id="editAccordionAddresses">
+          <!-- Endereço 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="editHeadingOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#editCollapseOne" aria-expanded="true" aria-controls="editCollapseOne">
+                Endereço 1 - Casa
+              </button>
+            </h2>
+            <div id="editCollapseOne" class="accordion-collapse collapse" aria-labelledby="editHeadingOne" data-bs-parent="#editAccordionAddresses">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editResidenceType1" class="form-label">Tipo de Residência</label>
+                      <input type="text" class="form-control" id="editResidenceType1" value="Casa">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editAddressType1" class="form-label">Tipo Logradouro</label>
+                      <input type="text" class="form-control" id="editAddressType1" value="Rua">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editStreet1" class="form-label">Logradouro</label>
+                      <input type="text" class="form-control" id="editStreet1" value="Rua das Flores">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-2">
+                    <div class="mb-3">
+                      <label for="editNumber1" class="form-label">Número</label>
+                      <input type="text" class="form-control" id="editNumber1" value="123">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editNeighborhood1" class="form-label">Bairro</label>
+                      <input type="text" class="form-control" id="editNeighborhood1" value="Centro">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editZipcode1" class="form-label">CEP</label>
+                      <input type="text" class="form-control" id="editZipcode1" value="12345-678">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editCity1" class="form-label">Cidade</label>
+                      <input type="text" class="form-control" id="editCity1" value="São Paulo">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editState1" class="form-label">Estado</label>
+                      <input type="text" class="form-control" id="editState1" value="SP">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editCountry1" class="form-label">País</label>
+                      <input type="text" class="form-control" id="editCountry1" value="Brasil">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="mb-3">
+                      <label for="editObservations1" class="form-label">Observações</label>
+                      <textarea class="form-control" id="editObservations1" rows="3">Casa com portão verde.</textarea>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Endereço 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="editHeadingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#editCollapseTwo" aria-expanded="false" aria-controls="editCollapseTwo">
+                Endereço 2 - Trabalho
+              </button>
+            </h2>
+            <div id="editCollapseTwo" class="accordion-collapse collapse" aria-labelledby="editHeadingTwo" data-bs-parent="#editAccordionAddresses">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editResidenceType2" class="form-label">Tipo de Residência</label>
+                      <input type="text" class="form-control" id="editResidenceType2" value="Apartamento">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editAddressType2" class="form-label">Tipo Logradouro</label>
+                      <input type="text" class="form-control" id="editAddressType2" value="Avenida">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editStreet2" class="form-label">Logradouro</label>
+                      <input type="text" class="form-control" id="editStreet2" value="Av. Paulista">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-2">
+                    <div class="mb-3">
+                      <label for="editNumber2" class="form-label">Número</label>
+                      <input type="text" class="form-control" id="editNumber2" value="1000">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editNeighborhood2" class="form-label">Bairro</label>
+                      <input type="text" class="form-control" id="editNeighborhood2" value="Bela Vista">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editZipcode2" class="form-label">CEP</label>
+                      <input type="text" class="form-control" id="editZipcode2" value="01310-100">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editCity2" class="form-label">Cidade</label>
+                      <input type="text" class="form-control" id="editCity2" value="São Paulo">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editState2" class="form-label">Estado</label>
+                      <input type="text" class="form-control" id="editState2" value="SP">
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label for="editCountry2" class="form-label">País</label>
+                      <input type="text" class="form-control" id="editCountry2" value="Brasil">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-12">
+                    <div class="mb-3">
+                      <label for="editObservations2" class="form-label">Observações</label>
+                      <textarea class="form-control" id="editObservations2" rows="3">Prédio comercial, 10º andar.</textarea>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr>
+
+        <!-- Seção de Cartões -->
+        <h5 class="mb-3">Cartões de Crédito</h5>
+        <div class="accordion" id="editAccordionCards">
+          <!-- Cartão 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="editHeadingCardOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#editCollapseCardOne" aria-expanded="true" aria-controls="editCollapseCardOne">
+                Cartão 1 - Visa
+              </button>
+            </h2>
+            <div id="editCollapseCardOne" class="accordion-collapse collapse" aria-labelledby="editHeadingCardOne" data-bs-parent="#editAccordionCards">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardNumber1" class="form-label">Nº do Cartão</label>
+                      <input type="text" class="form-control" id="editCardNumber1" value="4111 1111 1111 1111">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardName1" class="form-label">Nome Impresso</label>
+                      <input type="text" class="form-control" id="editCardName1" value="João da Silva">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardBrand1" class="form-label">Bandeira</label>
+                      <input type="text" class="form-control" id="editCardBrand1" value="Visa">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardCVC1" class="form-label">Código de Segurança (CVC)</label>
+                      <input type="text" class="form-control" id="editCardCVC1" value="123">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cartão 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="editHeadingCardTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#editCollapseCardTwo" aria-expanded="false" aria-controls="editCollapseCardTwo">
+                Cartão 2 - MasterCard
+              </button>
+            </h2>
+            <div id="editCollapseCardTwo" class="accordion-collapse collapse" aria-labelledby="editHeadingCardTwo" data-bs-parent="#editAccordionCards">
+              <div class="accordion-body">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardNumber2" class="form-label">Nº do Cartão</label>
+                      <input type="text" class="form-control" id="editCardNumber2" value="5500 0000 0000 0004">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardName2" class="form-label">Nome Impresso</label>
+                      <input type="text" class="form-control" id="editCardName2" value="João da Silva">
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardBrand2" class="form-label">Bandeira</label>
+                      <input type="text" class="form-control" id="editCardBrand2" value="MasterCard">
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label for="editCardCVC2" class="form-label">Código de Segurança (CVC)</label>
+                      <input type="text" class="form-control" id="editCardCVC2" value="456">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <button type="button" class="btn btn-primary">Salvar Alterações</button>
       </div>
     </div>
   </div>
