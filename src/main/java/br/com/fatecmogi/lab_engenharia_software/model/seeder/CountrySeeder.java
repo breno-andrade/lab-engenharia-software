@@ -2,6 +2,8 @@ package br.com.fatecmogi.lab_engenharia_software.model.seeder;
 
 import br.com.fatecmogi.lab_engenharia_software.model.entity.Country;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.CountryRepository;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.stereotype.Component;
 
@@ -9,7 +11,7 @@ import java.util.Arrays;
 import java.util.List;
 
 @Component
-public class CountrySeeder implements CommandLineRunner {
+public class CountrySeeder implements ApplicationRunner {
 
   private final CountryRepository countryRepository;
 
@@ -18,7 +20,7 @@ public class CountrySeeder implements CommandLineRunner {
   }
 
   @Override
-  public void run(String... args) throws Exception {
+  public void run(ApplicationArguments args) throws Exception {
     if (countryRepository.count() == 0) {
       List<String> countries = Arrays.asList(
           "Afghanistan", "Albania", "Algeria", "Andorra", "Angola",

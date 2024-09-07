@@ -4,7 +4,10 @@ import br.com.fatecmogi.lab_engenharia_software.model.entity.Country;
 import br.com.fatecmogi.lab_engenharia_software.model.entity.State;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.CountryRepository;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.StateRepository;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.CommandLineRunner;
+import org.springframework.context.annotation.DependsOn;
 import org.springframework.stereotype.Component;
 
 import java.util.Arrays;
@@ -12,7 +15,8 @@ import java.util.List;
 import java.util.Optional;
 
 @Component
-public class StateSeeder implements CommandLineRunner {
+@DependsOn("countrySeeder")
+public class StateSeeder implements ApplicationRunner {
 
   private final StateRepository stateRepository;
   private final CountryRepository countryRepository;
@@ -23,7 +27,7 @@ public class StateSeeder implements CommandLineRunner {
   }
 
   @Override
-  public void run(String... args) throws Exception {
+  public void run(ApplicationArguments args) throws Exception {
     if (stateRepository.count() == 0) {
       Optional<Country> brazil = countryRepository.findById(24L);
       if (brazil.isPresent()) {

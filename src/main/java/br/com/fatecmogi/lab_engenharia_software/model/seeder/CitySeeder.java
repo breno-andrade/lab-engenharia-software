@@ -4,7 +4,10 @@ import br.com.fatecmogi.lab_engenharia_software.model.entity.City;
 import br.com.fatecmogi.lab_engenharia_software.model.entity.State;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.CityRepository;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.StateRepository;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.CommandLineRunner;
+import org.springframework.context.annotation.DependsOn;
 import org.springframework.stereotype.Component;
 
 import java.util.Arrays;
@@ -12,7 +15,8 @@ import java.util.List;
 import java.util.Optional;
 
 @Component
-public class CitySeeder implements CommandLineRunner {
+@DependsOn("stateSeeder")
+public class CitySeeder implements ApplicationRunner {
 
   private final CityRepository cityRepository;
   private final StateRepository stateRepository;
@@ -23,7 +27,7 @@ public class CitySeeder implements CommandLineRunner {
   }
 
   @Override
-  public void run(String... args) throws Exception {
+  public void run(ApplicationArguments args) throws Exception {
     if (cityRepository.count() == 0) {
       Optional<State> acre = stateRepository.findById(1L);
       if (acre.isPresent()) {
