@@ -1,27 +1,18 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
-public class CardBrand {
-  private int id;
-  private String name;
+import jakarta.persistence.*;
+import lombok.*;
 
-  public CardBrand(String name) {
-    this.name = name;
-  }
+@Entity
+@Table(name = "card_brands")
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@AttributeOverride(name = "id", column = @Column(name = "brand_id"))
+@SequenceGenerator(name = "brand_seq", sequenceName = "card_brands_brand_id_seq", allocationSize = 1)
+public class CardBrand extends BaseEntity {
 
-  public CardBrand(int id, String name) {
-    this.id = id;
-    this.name = name;
-  }
-
-  public int getId() {
-    return id;
-  }
-
-  public String getName() {
-    return name;
-  }
-
-  public void setName(String name) {
-    this.name = name;
-  }
+  @Column(name = "brand_name", nullable = false, length = 50)
+  private String brandName;
 }

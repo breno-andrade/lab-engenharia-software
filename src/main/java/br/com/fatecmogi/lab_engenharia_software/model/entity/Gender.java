@@ -1,27 +1,18 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
-public class Gender {
-  private int id;
-  private String name;
+import jakarta.persistence.*;
+import lombok.*;
 
-  public Gender(String name) {
-    this.name = name;
-  }
+@Entity
+@Table(name = "genders")
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@AttributeOverride(name = "id", column = @Column(name = "gender_id"))
+@SequenceGenerator(name = "gender_seq", sequenceName = "genders_gender_id_seq", allocationSize = 1)
+public class Gender extends BaseEntity {
 
-  public Gender(int id, String name) {
-    this.id = id;
-    this.name = name;
-  }
-
-  public int getId() {
-    return id;
-  }
-
-  public String getName() {
-    return name;
-  }
-
-  public void setName(String name) {
-    this.name = name;
-  }
+  @Column(name = "gender_name", nullable = false, length = 50)
+  private String genderName;
 }

@@ -1,132 +1,58 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
-public class Address {
-   private int id;
-   private String residenceTupe;
-   private String streetType;
-   private String streetName;
-   private String number;
-   private String neighborhood;
-   private String zipCode;
-   private City city;
-   private State state;
-   private Country country;
-   private String note;
-   private boolean isBilling;
-   private boolean isShipping;
+import jakarta.persistence.*;
+import lombok.*;
 
-   public Address(String residenceTupe, String streetType, String streetName, String number, String neighborhood, String zipCode, City city, State state, Country country, String note, boolean isBilling, boolean isShipping) {
-      this.residenceTupe = residenceTupe;
-      this.streetType = streetType;
-      this.streetName = streetName;
-      this.number = number;
-      this.neighborhood = neighborhood;
-      this.zipCode = zipCode;
-      this.city = city;
-      this.state = state;
-      this.country = country;
-      this.note = note;
-      this.isBilling = isBilling;
-      this.isShipping = isShipping;
-   }
+@Entity
+@Table(name = "addresses")
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@AttributeOverride(name = "id", column = @Column(name = "address_id"))
+@SequenceGenerator(name = "address_seq", sequenceName = "address_id_seq", allocationSize = 1)
+public class Address extends BaseEntity {
 
-    public int getId() {
-        return id;
-    }
+  @Column(name = "residence_type", nullable = false, length = 255)
+  private String residenceType;
 
-    public String getResidenceTupe() {
-        return residenceTupe;
-    }
+  @Column(name = "street_type", nullable = false, length = 255)
+  private String streetType;
 
-    public void setResidenceTupe(String residenceTupe) {
-        this.residenceTupe = residenceTupe;
-    }
+  @Column(name = "street", nullable = false, length = 255)
+  private String street;
 
-    public String getStreetType() {
-        return streetType;
-    }
+  @Column(name = "address_number", nullable = false, length = 10)
+  private String addressNumber;
 
-    public void setStreetType(String streetType) {
-        this.streetType = streetType;
-    }
+  @Column(name = "neighborhood", nullable = false, length = 255)
+  private String neighborhood;
 
-    public String getStreetName() {
-        return streetName;
-    }
+  @Column(name = "zip_code", nullable = false, length = 15)
+  private String zipCode;
 
-    public void setStreetName(String streetName) {
-        this.streetName = streetName;
-    }
+  @ManyToOne
+  @JoinColumn(name = "city_id", nullable = false)
+  private City city;
 
-    public String getNumber() {
-        return number;
-    }
+  @ManyToOne
+  @JoinColumn(name = "state_id", nullable = false)
+  private State state;
 
-    public void setNumber(String number) {
-        this.number = number;
-    }
+  @ManyToOne
+  @JoinColumn(name = "country_id", nullable = false)
+  private Country country;
 
-    public String getNeighborhood() {
-        return neighborhood;
-    }
+  @ManyToOne
+  @JoinColumn(name = "client_id", nullable = false)
+  private Client client;
 
-    public void setNeighborhood(String neighborhood) {
-        this.neighborhood = neighborhood;
-    }
+  @Column(name = "note", length = 255)
+  private String note;
 
-    public String getZipCode() {
-        return zipCode;
-    }
+  @Column(name = "is_billing_address", nullable = false)
+  private boolean isBillingAddress;
 
-    public void setZipCode(String zipCode) {
-        this.zipCode = zipCode;
-    }
-
-    public City getCity() {
-        return city;
-    }
-
-    public void setCity(City city) {
-        this.city = city;
-    }
-
-    public State getState() {
-        return state;
-    }
-
-    public void setState(State state) {
-        this.state = state;
-    }
-
-    public Country getCountry() {
-        return country;
-    }
-
-    public void setCountry(Country country) {
-        this.country = country;
-    }
-
-    public String getNote() {
-        return note;
-    }
-
-    public void setNote(String note) {
-        this.note = note;
-    }
-
-    public boolean isBilling() {
-        return isBilling;
-    }
-
-    public void setBilling(boolean billing) {
-        isBilling = billing;
-    }
-
-    public boolean isShipping() {
-        return isShipping;
-    }
-
-    public void setShipping(boolean shipping) {
-        isShipping = shipping;
-    }
+  @Column(name = "is_shipping_address", nullable = false)
+  private boolean isShippingAddress;
 }

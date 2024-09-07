@@ -1,60 +1,32 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
-public class CreditCard {
-  private int id;
-  private String number;
-  private String holderName;
-  private String cvv;
-  private CardBrand cardBrand;
+import jakarta.persistence.*;
+import lombok.*;
 
-  public CreditCard(String number, String holderName, String cvv, CardBrand cardBrand) {
-    this.number = number;
-    this.holderName = holderName;
-    this.cvv = cvv;
-    this.cardBrand = cardBrand;
-  }
+@Entity
+@Table(name = "credit_cards")
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@AttributeOverride(name = "id", column = @Column(name = "card_id"))
+@SequenceGenerator(name = "card_seq", sequenceName = "credit_cards_card_id_seq", allocationSize = 1)
+public class CreditCard extends BaseEntity {
 
-  public CreditCard(int id, String number, String holderName, String cvv, CardBrand cardBrand) {
-    this.id = id;
-    this.number = number;
-    this.holderName = holderName;
-    this.cvv = cvv;
-    this.cardBrand = cardBrand;
-  }
+  @Column(name = "card_number", nullable = false, length = 16)
+  private String cardNumber;
 
-  public int getId() {
-    return id;
-  }
+  @Column(name = "cardholder_name", nullable = false, length = 255)
+  private String cardholderName;
 
-  public String getNumber() {
-    return number;
-  }
+  @Column(name = "security_code", nullable = false, length = 4)
+  private String securityCode;
 
-  public void setNumber(String number) {
-    this.number = number;
-  }
+  @ManyToOne
+  @JoinColumn(name = "client_id", nullable = false)
+  private Client client;
 
-  public String getHolderName() {
-    return holderName;
-  }
-
-  public void setHolderName(String holderName) {
-    this.holderName = holderName;
-  }
-
-  public String getCvv() {
-    return cvv;
-  }
-
-  public void setCvv(String cvv) {
-    this.cvv = cvv;
-  }
-
-  public CardBrand getCardBrand() {
-    return cardBrand;
-  }
-
-  public void setCardBrand(CardBrand cardBrand) {
-    this.cardBrand = cardBrand;
-  }
+  @ManyToOne
+  @JoinColumn(name = "brand_id", nullable = false)
+  private CardBrand brand;
 }

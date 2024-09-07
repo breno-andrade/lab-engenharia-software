@@ -1,27 +1,27 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
-public class State {
-  private int id;
+import jakarta.persistence.*;
+import lombok.*;
+
+import java.util.List;
+
+@Entity
+@Table(name = "states")
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@AttributeOverride(name = "id", column = @Column(name = "state_id"))
+@SequenceGenerator(name = "state_seq", sequenceName = "states_state_id_seq", allocationSize = 1)
+public class State extends BaseEntity {
+
+  @Column(name = "state_name", nullable = false, length = 255)
   private String name;
 
-  public State(String name) {
-    this.name = name;
-  }
+  @ManyToOne
+  @JoinColumn(name = "country_id", nullable = false)
+  private Country country;
 
-  public State(int id, String name) {
-    this.id = id;
-    this.name = name;
-  }
-
-  public int getId() {
-    return id;
-  }
-
-  public String getName() {
-    return name;
-  }
-
-  public void setName(String name) {
-    this.name = name;
-  }
+  @OneToMany(mappedBy = "state", cascade = CascadeType.ALL)
+  private List<City> cities;
 }
