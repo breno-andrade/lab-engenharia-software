@@ -9,7 +9,6 @@ public class LabEngenhariaSoftwareApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(LabEngenhariaSoftwareApplication.class, args);
-		PostgresConnection.testConnection();
 	}
 
 }
