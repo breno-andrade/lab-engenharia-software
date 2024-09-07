@@ -4,6 +4,7 @@ import br.com.fatecmogi.lab_engenharia_software.model.entity.Country;
 import br.com.fatecmogi.lab_engenharia_software.model.entity.State;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.CountryRepository;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.StateRepository;
+import jakarta.transaction.Transactional;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.boot.CommandLineRunner;
@@ -15,9 +16,7 @@ import java.util.List;
 import java.util.Optional;
 
 @Component
-@DependsOn("countrySeeder")
 public class StateSeeder implements ApplicationRunner {
-
   private final StateRepository stateRepository;
   private final CountryRepository countryRepository;
 
@@ -27,6 +26,7 @@ public class StateSeeder implements ApplicationRunner {
   }
 
   @Override
+  @DependsOn("countrySeeder")
   public void run(ApplicationArguments args) throws Exception {
     if (stateRepository.count() == 0) {
       Optional<Country> brazil = countryRepository.findById(24L);

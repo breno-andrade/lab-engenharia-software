@@ -12,7 +12,6 @@ import java.util.List;
 
 @Component
 public class CountrySeeder implements ApplicationRunner {
-
   private final CountryRepository countryRepository;
 
   public CountrySeeder(CountryRepository countryRepository) {
