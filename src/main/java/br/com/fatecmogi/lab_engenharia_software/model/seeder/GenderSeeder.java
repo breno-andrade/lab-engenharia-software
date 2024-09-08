@@ -2,10 +2,10 @@ package br.com.fatecmogi.lab_engenharia_software.model.seeder;
 
 import br.com.fatecmogi.lab_engenharia_software.model.entity.Gender;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.GenderRepository;
+import jakarta.transaction.Transactional;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
 import org.springframework.stereotype.Component;
-import org.springframework.transaction.annotation.Transactional;
 
 import java.util.Arrays;
 import java.util.List;
@@ -20,6 +20,7 @@ public class GenderSeeder implements ApplicationRunner {
   }
 
   @Override
+  @Transactional
   public void run(ApplicationArguments args) throws Exception {
     if (genderRepository.count() == 0) {
       List<String> genders = Arrays.asList("Masculino", "Feminino", "Prefiro não informar");

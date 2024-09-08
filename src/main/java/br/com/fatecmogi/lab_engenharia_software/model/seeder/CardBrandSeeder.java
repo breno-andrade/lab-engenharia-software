@@ -24,7 +24,7 @@ public class CardBrandSeeder implements ApplicationRunner {
   public void run(ApplicationArguments args) throws Exception {
     if (cardBrandRepository.count() == 0) {
       List<String> cardBrands = Arrays.asList("Visa", "Mastercard", "American Express", "Elo", "Hipercard", "Diners Club", "Discover");
-      
+
       for (String brandName : cardBrands) {
         CardBrand cardBrand = new CardBrand();
         cardBrand.setBrandName(brandName);

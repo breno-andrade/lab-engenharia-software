@@ -27,6 +27,7 @@ public class StateSeeder implements ApplicationRunner {
 
   @Override
   @DependsOn("countrySeeder")
+  @Transactional
   public void run(ApplicationArguments args) throws Exception {
     if (stateRepository.count() == 0) {
       Optional<Country> brazil = countryRepository.findById(24L);

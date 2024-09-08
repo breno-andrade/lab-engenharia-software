@@ -26,6 +26,7 @@ public class CitySeeder implements ApplicationRunner {
 
   @Override
   @DependsOn("stateSeeder")
+  @Transactional
   public void run(ApplicationArguments args) throws Exception {
     if (cityRepository.count() == 0) {
       Optional<State> acre = stateRepository.findById(1L);
