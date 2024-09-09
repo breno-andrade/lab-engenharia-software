@@ -1,6 +1,7 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.constraints.NotBlank;
 import lombok.*;
 
 @Entity
@@ -13,6 +14,7 @@ import lombok.*;
 @SequenceGenerator(name = "phone_seq", sequenceName = "phones_phone_id_seq", allocationSize = 1)
 public class Phone extends BaseEntity {
 
+  @NotBlank(message = "O número de telefone é obrigatório")
   @Column(name = "phone_number", nullable = false, length = 20)
   private String phoneNumber;
 

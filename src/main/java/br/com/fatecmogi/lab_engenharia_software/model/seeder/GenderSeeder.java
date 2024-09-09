@@ -27,7 +27,7 @@ public class GenderSeeder implements ApplicationRunner {
 
       for (String genderName : genders) {
         Gender gender = new Gender();
-        gender.setGenderName(genderName);
+        gender.setName(genderName);
         genderRepository.save(gender);
       }
 
