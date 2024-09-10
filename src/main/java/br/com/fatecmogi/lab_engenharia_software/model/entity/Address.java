@@ -1,6 +1,8 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.Valid;
+import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 @Entity
@@ -13,8 +15,11 @@ import lombok.*;
 @SequenceGenerator(name = "address_seq", sequenceName = "address_id_seq", allocationSize = 1)
 public class Address extends BaseEntity {
 
-  @Column(name = "residence_type", nullable = false, length = 255)
-  private String residenceType;
+  @Valid
+  @NotNull(message = "O tipo de residência é obrigatório")
+  @ManyToOne
+  @JoinColumn(name = "residence_type_id", nullable = false)
+  private ResidenceType residenceType;
 
   @Column(name = "street_type", nullable = false, length = 255)
   private String streetType;
