@@ -1,5 +1,6 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -23,5 +24,6 @@ public class State extends BaseEntity {
   private Country country;
 
   @OneToMany(mappedBy = "state", cascade = CascadeType.ALL)
+  @JsonIgnore
   private List<City> cities;
 }

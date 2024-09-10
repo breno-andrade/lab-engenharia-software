@@ -1,7 +1,9 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import jakarta.validation.Valid;
+import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
@@ -21,43 +23,57 @@ public class Address extends BaseEntity {
   @JoinColumn(name = "residence_type_id", nullable = false)
   private ResidenceType residenceType;
 
+  @NotBlank(message = "O tipo de logradouro é obrigatório")
   @Column(name = "street_type", nullable = false, length = 255)
   private String streetType;
 
+  @NotBlank(message = "O logradouro é obrigatório")
   @Column(name = "street", nullable = false, length = 255)
   private String street;
 
+  @NotBlank(message = "O número do endereço é obrigatório")
   @Column(name = "address_number", nullable = false, length = 10)
   private String addressNumber;
 
+  @NotBlank(message = "O bairro é obrigatório")
   @Column(name = "neighborhood", nullable = false, length = 255)
   private String neighborhood;
 
+  @NotBlank(message = "O CEP é obrigatório")
   @Column(name = "zip_code", nullable = false, length = 15)
   private String zipCode;
 
+  @Valid
+  @NotNull(message = "A cidade é obrigatória")
   @ManyToOne
   @JoinColumn(name = "city_id", nullable = false)
   private City city;
 
+  @Valid
+  @NotNull(message = "O estado é obrigatório")
   @ManyToOne
   @JoinColumn(name = "state_id", nullable = false)
   private State state;
 
+  @Valid
+  @NotNull(message = "O país é obrigatório")
   @ManyToOne
   @JoinColumn(name = "country_id", nullable = false)
   private Country country;
 
   @ManyToOne
   @JoinColumn(name = "client_id", nullable = false)
+  @JsonIgnore
   private Client client;
 
   @Column(name = "note", length = 255)
   private String note;
 
+  @NotNull(message = "O endereço de cobrança é obrigatório")
   @Column(name = "is_billing_address", nullable = false)
   private boolean isBillingAddress;
 
+  @NotNull(message = "O endereço de entrega é obrigatório")
   @Column(name = "is_shipping_address", nullable = false)
   private boolean isShippingAddress;
 }

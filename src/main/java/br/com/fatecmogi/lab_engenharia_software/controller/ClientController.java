@@ -1,12 +1,10 @@
 package br.com.fatecmogi.lab_engenharia_software.controller;
 
-import br.com.fatecmogi.lab_engenharia_software.model.entity.Client;
-import br.com.fatecmogi.lab_engenharia_software.model.entity.Gender;
-import br.com.fatecmogi.lab_engenharia_software.model.entity.PhoneType;
-import br.com.fatecmogi.lab_engenharia_software.model.entity.ResidenceType;
+import br.com.fatecmogi.lab_engenharia_software.model.entity.*;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.GenderRepository;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.PhoneTypeRepository;
 import br.com.fatecmogi.lab_engenharia_software.model.repository.ResidenceTypeRepository;
+import br.com.fatecmogi.lab_engenharia_software.model.repository.CountryRepository;
 import org.springframework.stereotype.Controller;
 import org.springframework.validation.BindingResult;
 import org.springframework.validation.annotation.Validated;
@@ -25,15 +23,18 @@ public class ClientController {
   private final PhoneTypeRepository phoneTypeRepository;
   private final GenderRepository genderRepository;
   private final ResidenceTypeRepository residenceTypeRepository;
+  private final CountryRepository countryRepository;
 
   public ClientController(
       PhoneTypeRepository phoneTypeRepository,
       GenderRepository genderRepository,
-      ResidenceTypeRepository residenceTypeRepository
+      ResidenceTypeRepository residenceTypeRepository,
+      CountryRepository countryRepository
   ) {
     this.phoneTypeRepository = phoneTypeRepository;
     this.genderRepository = genderRepository;
     this.residenceTypeRepository = residenceTypeRepository;
+    this.countryRepository = countryRepository;
   }
 
   @GetMapping("")
@@ -47,15 +48,10 @@ public class ClientController {
     ModelAndView modelAndView = new ModelAndView("/client/client-add");
 
     modelAndView.addObject("client", client);
-
-    List<PhoneType> phoneTypes = phoneTypeRepository.findAll();
-    modelAndView.addObject("phoneTypes", phoneTypes);
-
-    List<Gender> genders = genderRepository.findAll();
-    modelAndView.addObject("genders", genders);
-
-    List<ResidenceType> residenceTypes = residenceTypeRepository.findAll();
-    modelAndView.addObject("residenceTypes", residenceTypes);
+    modelAndView.addObject("phoneTypes", phoneTypeRepository.findAll());
+    modelAndView.addObject("genders", genderRepository.findAll());
+    modelAndView.addObject("residenceTypes", residenceTypeRepository.findAll());
+    modelAndView.addObject("countries", countryRepository.findAll());
 
     return modelAndView;
   }
