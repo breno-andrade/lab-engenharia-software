@@ -14,7 +14,7 @@ import lombok.*;
 @SequenceGenerator(name = "brand_seq", sequenceName = "card_brands_brand_id_seq", allocationSize = 1)
 public class CardBrand extends BaseEntity {
 
-  @NotBlank(message = "A bandeira do cartão é obrigatória")
+  @NotBlank(message = "O nome da bandeira é obrigatório")
   @Column(name = "brand_name", nullable = false, length = 50)
   private String name;
 }
