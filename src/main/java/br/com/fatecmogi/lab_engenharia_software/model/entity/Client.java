@@ -62,17 +62,14 @@ public class Client extends BaseEntity {
   private Boolean active;
 
   @Valid
-  @NotEmpty(message = "Pelo menos um telefone é obrigatório")
   @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
   private List<Phone> phones = new ArrayList<>();
 
   @Valid
-  @NotEmpty(message = "Pelo menos um endereço é obrigatório")
   @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
   private List<Address> addresses = new ArrayList<>();
 
   @Valid
-  @NotEmpty(message = "Pelo menos um cartão de crédito é obrigatório")
   @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
   private List<CreditCard> creditCards = new ArrayList<>();
 

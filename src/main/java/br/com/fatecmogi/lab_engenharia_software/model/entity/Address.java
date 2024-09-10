@@ -3,8 +3,8 @@ package br.com.fatecmogi.lab_engenharia_software.model.entity;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import jakarta.validation.Valid;
-import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.NotBlank;
 import lombok.*;
 
 @Entity
@@ -17,8 +17,12 @@ import lombok.*;
 @SequenceGenerator(name = "address_seq", sequenceName = "address_id_seq", allocationSize = 1)
 public class Address extends BaseEntity {
 
-  @Valid
+  @NotBlank(message = "O nome do endereço é obrigatório")
+  @Column(name = "address_name", nullable = false, length = 255)
+  private String name;
+
   @NotNull(message = "O tipo de residência é obrigatório")
+  @Valid
   @ManyToOne
   @JoinColumn(name = "residence_type_id", nullable = false)
   private ResidenceType residenceType;
@@ -43,20 +47,20 @@ public class Address extends BaseEntity {
   @Column(name = "zip_code", nullable = false, length = 15)
   private String zipCode;
 
-  @Valid
   @NotNull(message = "A cidade é obrigatória")
+  @Valid
   @ManyToOne
   @JoinColumn(name = "city_id", nullable = false)
   private City city;
 
-  @Valid
   @NotNull(message = "O estado é obrigatório")
+  @Valid
   @ManyToOne
   @JoinColumn(name = "state_id", nullable = false)
   private State state;
 
-  @Valid
   @NotNull(message = "O país é obrigatório")
+  @Valid
   @ManyToOne
   @JoinColumn(name = "country_id", nullable = false)
   private Country country;
@@ -69,11 +73,11 @@ public class Address extends BaseEntity {
   @Column(name = "note", length = 255)
   private String note;
 
-  @NotNull(message = "O endereço de cobrança é obrigatório")
+
   @Column(name = "is_billing_address", nullable = false)
   private boolean isBillingAddress;
 
-  @NotNull(message = "O endereço de entrega é obrigatório")
+
   @Column(name = "is_shipping_address", nullable = false)
   private boolean isShippingAddress;
 }

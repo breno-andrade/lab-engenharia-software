@@ -111,14 +111,14 @@
 
     <h4>Etapa 4: Novo Endereço de Entrega</h4>
     <div class="mb-3">
-      <label for="addressName" class="form-label">Nome do Endereço</label>
-      <input type="text" id="addressName" class="form-control" th:field="*{addresses[0].note}" placeholder="Ex: Casa, Trabalho, etc.">
-      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].note')}" th:errors="*{addresses[0].note}"></div>
+      <label for="addressName" class="form-label">Apelido</label>
+      <input type="text" id="addressName" class="form-control" th:field="*{addresses[0].name}" placeholder="Nome da rua">
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].name')}" th:errors="*{addresses[0].name}"></div>
     </div>
 
     <div class="mb-3">
       <label for="residenceType" class="form-label">Tipo de Residência</label>
-      <select id="residenceType" class="form-select" th:field="*{addresses[0].residenceType.id}">
+      <select id="residenceType" class="form-select" th:field="*{addresses[0].residenceType}">
         <option value="">Selecione o tipo</option>
         <option th:each="type : ${residenceTypes}" th:value="${type.id}" th:text="${type.name}"></option>
       </select>
@@ -159,7 +159,7 @@
     <!-- Dropdown para País -->
     <div class="mb-3">
       <label for="country" class="form-label">País</label>
-      <select id="country" class="form-select" th:field="*{addresses[0].country.id}">
+      <select id="country" class="form-select" th:field="*{addresses[0].country}">
         <option value="">Selecione o país</option>
         <option th:each="country : ${countries}" th:value="${country.id}" th:text="${country.name}"></option>
       </select>
@@ -183,6 +183,13 @@
       </select>
       <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].city')}" th:errors="*{addresses[0].city}"></div>
     </div>
+
+    <div class="mb-3">
+      <label for="addressNote" class="form-label">Observações do Endereço</label>
+      <textarea id="addressNote" class="form-control" th:field="*{addresses[0].note}" rows="4" placeholder="Ex: Próximo ao posto de gasolina."></textarea>
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].note')}" th:errors="*{addresses[0].note}"></div>
+    </div>
+
 
     <hr class="mb-3">
 

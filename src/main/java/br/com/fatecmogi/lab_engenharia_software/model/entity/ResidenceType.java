@@ -14,7 +14,7 @@ import lombok.*;
 @SequenceGenerator(name = "residence_type_seq", sequenceName = "residence_types_residence_type_id_seq", allocationSize = 1)
 public class ResidenceType extends BaseEntity {
 
-  @NotBlank(message = "O tipo de residência é obrigatório")
+  @NotBlank(message = "O nome do tipo de residência é obrigatório")
   @Column(name = "type_name", nullable = false, length = 100)
   private String name;
 
