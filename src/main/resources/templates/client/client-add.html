@@ -184,6 +184,42 @@
       <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].city')}" th:errors="*{addresses[0].city}"></div>
     </div>
 
+    <hr class="mb-3">
+
+    <h4>Etapa 5: Novo Cartão de Crédito</h4>
+    <div class="mb-3">
+      <label for="cardNumber" class="form-label">Número do Cartão</label>
+      <input type="text" id="cardNumber" class="form-control" th:field="*{creditCards[0].number}" placeholder="0000 0000 0000 0000">
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCards[0].number')}" th:errors="*{creditCards[0].number}"></div>
+    </div>
+    <div class="mb-3">
+      <label for="cardName" class="form-label">Nome Impresso no Cartão</label>
+      <input type="text" id="cardName" class="form-control" th:field="*{creditCards[0].cardholderName}" placeholder="Nome impresso no cartão">
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCards[0].cardholderName')}" th:errors="*{creditCards[0].cardholderName}"></div>
+    </div>
+    <div class="mb-3">
+      <label for="cardBrand" class="form-label">Bandeira do Cartão</label>
+      <select id="cardBrand" class="form-select" th:field="*{creditCards[0].brand}">
+        <option value="">Selecione a bandeira</option>
+        <option th:each="brand : ${cardBrands}" th:value="${brand.id}" th:text="${brand.name}"></option>
+      </select>
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCards[0].brand')}" th:errors="*{creditCards[0].brand}"></div>
+    </div>
+
+
+    <div class="mb-3">
+      <label for="cardCVC" class="form-label">Código de Segurança (CVC)</label>
+      <input type="text" id="cardCVC" class="form-control" th:field="*{creditCards[0].securityCode}" placeholder="123">
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCards[0].securityCode')}" th:errors="*{creditCards[0].securityCode}"></div>
+    </div>
+<!--    <div class="form-check mb-3">-->
+<!--      <input class="form-check-input" type="checkbox" th:field="*{creditCards[0].defaultCard}" id="defaultCard">-->
+<!--      <label class="form-check-label" for="defaultCard">-->
+<!--        Marcar como cartão preferencial-->
+<!--      </label>-->
+<!--      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCards[0].defaultCard')}" th:errors="*{creditCards[0].defaultCard}"></div>-->
+<!--    </div>-->
+
 
     <!-- Botão Finalizar -->
     <div class="row mt-4 mb-5">

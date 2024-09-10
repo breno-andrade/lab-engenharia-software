@@ -1,10 +1,7 @@
 package br.com.fatecmogi.lab_engenharia_software.controller;
 
 import br.com.fatecmogi.lab_engenharia_software.model.entity.*;
-import br.com.fatecmogi.lab_engenharia_software.model.repository.GenderRepository;
-import br.com.fatecmogi.lab_engenharia_software.model.repository.PhoneTypeRepository;
-import br.com.fatecmogi.lab_engenharia_software.model.repository.ResidenceTypeRepository;
-import br.com.fatecmogi.lab_engenharia_software.model.repository.CountryRepository;
+import br.com.fatecmogi.lab_engenharia_software.model.repository.*;
 import org.springframework.stereotype.Controller;
 import org.springframework.validation.BindingResult;
 import org.springframework.validation.annotation.Validated;
@@ -24,17 +21,23 @@ public class ClientController {
   private final GenderRepository genderRepository;
   private final ResidenceTypeRepository residenceTypeRepository;
   private final CountryRepository countryRepository;
+  private final CreditCardRepository creditCardRepository;
+  private final CardBrandRepository cardBrandRepository;
 
   public ClientController(
       PhoneTypeRepository phoneTypeRepository,
       GenderRepository genderRepository,
       ResidenceTypeRepository residenceTypeRepository,
-      CountryRepository countryRepository
+      CountryRepository countryRepository,
+      CreditCardRepository creditCardRepository,
+      CardBrandRepository cardBrandRepository
   ) {
     this.phoneTypeRepository = phoneTypeRepository;
     this.genderRepository = genderRepository;
     this.residenceTypeRepository = residenceTypeRepository;
     this.countryRepository = countryRepository;
+    this.creditCardRepository = creditCardRepository;
+    this.cardBrandRepository = cardBrandRepository;
   }
 
   @GetMapping("")
@@ -52,6 +55,8 @@ public class ClientController {
     modelAndView.addObject("genders", genderRepository.findAll());
     modelAndView.addObject("residenceTypes", residenceTypeRepository.findAll());
     modelAndView.addObject("countries", countryRepository.findAll());
+    modelAndView.addObject("creditCards", creditCardRepository.findAll());
+    modelAndView.addObject("cardBrands", cardBrandRepository.findAll());
 
     return modelAndView;
   }

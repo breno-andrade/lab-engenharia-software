@@ -27,7 +27,7 @@ public class CardBrandSeeder implements ApplicationRunner {
 
       for (String brandName : cardBrands) {
         CardBrand cardBrand = new CardBrand();
-        cardBrand.setBrandName(brandName);
+        cardBrand.setName(brandName);
         cardBrandRepository.save(cardBrand);
       }
 

@@ -58,6 +58,9 @@ public class Client extends BaseEntity {
   @Transient
   private String confirmPassword;
 
+  @Column(name = "active", nullable = false)
+  private Boolean active;
+
   @Valid
   @NotEmpty(message = "Pelo menos um telefone é obrigatório")
   @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
@@ -67,4 +70,12 @@ public class Client extends BaseEntity {
   @NotEmpty(message = "Pelo menos um endereço é obrigatório")
   @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
   private List<Address> addresses = new ArrayList<>();
+
+  @Valid
+  @NotEmpty(message = "Pelo menos um cartão de crédito é obrigatório")
+  @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
+  private List<CreditCard> creditCards = new ArrayList<>();
+
+  //todo: marcar como principal.
+
 }
