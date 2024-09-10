@@ -1,7 +1,10 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
 import jakarta.persistence.*;
+import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 @Entity
@@ -18,6 +21,8 @@ public class Phone extends BaseEntity {
   @Column(name = "phone_number", nullable = false, length = 20)
   private String phoneNumber;
 
+  @Valid
+  @NotNull(message = "O tipo de telefone é obrigatório")
   @ManyToOne
   @JoinColumn(name = "type_id", nullable = false)
   private PhoneType phoneType;

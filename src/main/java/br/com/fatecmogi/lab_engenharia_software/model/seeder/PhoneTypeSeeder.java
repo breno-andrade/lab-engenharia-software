@@ -27,7 +27,7 @@ public class PhoneTypeSeeder implements ApplicationRunner {
 
       for (String typeName : phoneTypes) {
         PhoneType phoneType = new PhoneType();
-        phoneType.setTypeName(typeName);
+        phoneType.setName(typeName);
         phoneTypeRepository.save(phoneType);
       }
 
