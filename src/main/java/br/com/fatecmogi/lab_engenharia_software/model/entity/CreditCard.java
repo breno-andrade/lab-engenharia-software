@@ -28,10 +28,6 @@ public class CreditCard extends BaseEntity {
   @Column(name = "security_code", nullable = false, length = 4)
   private String securityCode;
 
-  @ManyToOne
-  @JoinColumn(name = "client_id", nullable = false)
-  private Client client;
-
   @Valid
   @NotNull(message = "A bandeira do cartão é obrigatória")
   @ManyToOne

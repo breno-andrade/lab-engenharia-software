@@ -59,18 +59,21 @@ public class Client extends BaseEntity {
   private String confirmPassword;
 
   @Column(name = "active", nullable = false)
-  private Boolean active;
+  private Boolean active = true;
 
   @Valid
-  @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
+  @OneToMany(cascade = CascadeType.ALL, orphanRemoval = true)
+  @JoinColumn(name = "client_id")
   private List<Phone> phones = new ArrayList<>();
 
   @Valid
-  @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
+  @OneToMany(cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
+  @JoinColumn(name = "client_id")
   private List<Address> addresses = new ArrayList<>();
 
   @Valid
-  @OneToMany(mappedBy = "client", cascade = CascadeType.ALL, orphanRemoval = true)
+  @OneToMany(cascade = CascadeType.ALL, orphanRemoval = true)
+  @JoinColumn(name = "client_id")
   private List<CreditCard> creditCards = new ArrayList<>();
 
   //todo: marcar como principal.

@@ -25,6 +25,11 @@
   <form th:action="@{/clientes/cadastrar}" th:object="${client}" method="post">
 
     <h4>Etapa 1: Dados Pessoais</h4>
+    <div class="mb-3 form-check">
+      <input type="checkbox" class="form-check-input" id="active" th:field="*{active}">
+      <label class="form-check-label fs-4" for="active">Ativo</label>
+    </div>
+
     <div class="row mb-3">
       <div class="col">
         <label for="firstName" class="form-label">Nome</label>

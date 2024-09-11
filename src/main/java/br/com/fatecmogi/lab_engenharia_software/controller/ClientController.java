@@ -23,6 +23,7 @@ public class ClientController {
   private final CountryRepository countryRepository;
   private final CreditCardRepository creditCardRepository;
   private final CardBrandRepository cardBrandRepository;
+  private final ClientRepository clientRepository;
 
   public ClientController(
       PhoneTypeRepository phoneTypeRepository,
@@ -30,7 +31,8 @@ public class ClientController {
       ResidenceTypeRepository residenceTypeRepository,
       CountryRepository countryRepository,
       CreditCardRepository creditCardRepository,
-      CardBrandRepository cardBrandRepository
+      CardBrandRepository cardBrandRepository,
+      ClientRepository clientRepository
   ) {
     this.phoneTypeRepository = phoneTypeRepository;
     this.genderRepository = genderRepository;
@@ -38,6 +40,7 @@ public class ClientController {
     this.countryRepository = countryRepository;
     this.creditCardRepository = creditCardRepository;
     this.cardBrandRepository = cardBrandRepository;
+    this.clientRepository = clientRepository;
   }
 
   @GetMapping("")
@@ -70,6 +73,7 @@ public class ClientController {
     // TODO: Lógica para salvar o cliente e telefone no banco de dados
     System.out.println("Cliente cadastrado");
 
+    clientRepository.save(client);
     return new ModelAndView("redirect:/clientes");
   }
 }

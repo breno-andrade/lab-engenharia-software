@@ -24,7 +24,7 @@ public class Address extends BaseEntity {
   @NotNull(message = "O tipo de residência é obrigatório")
   @Valid
   @ManyToOne
-  @JoinColumn(name = "residence_type_id", nullable = false)
+  @JoinColumn(name = "residence_type_id")
   private ResidenceType residenceType;
 
   @NotBlank(message = "O tipo de logradouro é obrigatório")
@@ -65,10 +65,6 @@ public class Address extends BaseEntity {
   @JoinColumn(name = "country_id", nullable = false)
   private Country country;
 
-  @ManyToOne
-  @JoinColumn(name = "client_id", nullable = false)
-  @JsonIgnore
-  private Client client;
 
   @Column(name = "note", length = 255)
   private String note;

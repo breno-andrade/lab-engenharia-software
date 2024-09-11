@@ -26,8 +26,4 @@ public class Phone extends BaseEntity {
   @ManyToOne
   @JoinColumn(name = "type_id", nullable = false)
   private PhoneType phoneType;
-
-  @ManyToOne
-  @JoinColumn(name = "client_id", nullable = false)
-  private Client client;
 }
