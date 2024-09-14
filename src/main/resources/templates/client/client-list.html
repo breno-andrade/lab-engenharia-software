@@ -83,7 +83,7 @@
           </button>
           <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
             <!-- Link para detalhes do cliente -->
-            <li><a class="dropdown-item" href="#" data-bs-toggle="modal" th:data-bs-target="'#itemDetailsModal_' + ${client.id}">Ver Detalhes</a></li>
+            <li><a class="dropdown-item" th:href="@{/clientes/{id}(id=${client.id})}">Ver Detalhes</a></li>
             <!-- Link para editar o cliente -->
             <li><a class="dropdown-item" href="#" data-bs-toggle="modal" th:data-bs-target="'#editClientModal_' + ${client.id}">Editar</a></li>
             <!-- Link para adicionar um novo cartão -->

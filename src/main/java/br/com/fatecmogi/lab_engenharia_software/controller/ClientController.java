@@ -6,9 +6,12 @@ import org.springframework.stereotype.Controller;
 import org.springframework.validation.BindingResult;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.servlet.ModelAndView;
+import jakarta.persistence.EntityNotFoundException;
+
 
 import java.util.List;
 
@@ -49,6 +52,16 @@ public class ClientController {
 
     modelAndViel.addObject("clients", clientRepository.findAll());
     return modelAndViel;
+  }
+
+  @GetMapping("/{id}")
+  public ModelAndView loadClientDetailsPage(@PathVariable Long id) {
+    Client client = clientRepository.findById(id)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + id));
+
+    ModelAndView modelAndView = new ModelAndView("/client/client-details");
+    modelAndView.addObject("client", client);
+    return modelAndView;
   }
 
 
