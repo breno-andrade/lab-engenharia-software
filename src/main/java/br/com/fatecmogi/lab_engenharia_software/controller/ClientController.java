@@ -45,7 +45,10 @@ public class ClientController {
 
   @GetMapping("")
   public ModelAndView loadClientListPage() {
-    return new ModelAndView("/client/client-list");
+    ModelAndView modelAndViel = new ModelAndView("/client/client-list");
+
+    modelAndViel.addObject("clients", clientRepository.findAll());
+    return modelAndViel;
   }
 
 
@@ -70,7 +73,7 @@ public class ClientController {
     if (bindingResult.hasErrors()) {
       return loadNewClientPage(client);
     }
-    // TODO: Lógica para salvar o cliente e telefone no banco de dados
+    // TODO: Adicionar validações para garantir regras de negócio
     System.out.println("Cliente cadastrado");
 
     clientRepository.save(client);
