@@ -5,21 +5,17 @@ import br.com.fatecmogi.lab_engenharia_software.model.repository.*;
 import org.springframework.stereotype.Controller;
 import org.springframework.validation.BindingResult;
 import org.springframework.validation.annotation.Validated;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.ModelAndView;
 import jakarta.persistence.EntityNotFoundException;
 
-
-import java.util.List;
-
+// TODO: Adicionar identificação de cartão principal.
+// TODO: Adicionar data de expiração do cartão.
+// TODO: Adicionar exibição de erros ao inserir novo cartão.
 
 @Controller
 @RequestMapping("/clientes")
 public class ClientController {
-
   private final PhoneTypeRepository phoneTypeRepository;
   private final GenderRepository genderRepository;
   private final ResidenceTypeRepository residenceTypeRepository;
@@ -64,7 +60,6 @@ public class ClientController {
     return modelAndView;
   }
 
-
   @GetMapping("/cadastrar")
   public ModelAndView loadNewClientPage(Client client) {
     ModelAndView modelAndView = new ModelAndView("/client/client-add");
@@ -80,7 +75,6 @@ public class ClientController {
     return modelAndView;
   }
 
-
   @PostMapping("/cadastrar")
   public ModelAndView addNewClient(@Validated Client client, BindingResult bindingResult) {
     if (bindingResult.hasErrors()) {
@@ -91,5 +85,77 @@ public class ClientController {
 
     clientRepository.save(client);
     return new ModelAndView("redirect:/clientes");
+  }
+
+  @GetMapping("/{clientId}/cartoes")
+  public ModelAndView loadCardListPage(@PathVariable Long clientId, CreditCard creditCard) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    ModelAndView modelAndView = new ModelAndView("/client/credit-card/credit-card-add");
+    modelAndView.addObject("client", client);
+    modelAndView.addObject("cardBrands", cardBrandRepository.findAll());
+    modelAndView.addObject("creditCard", creditCard);
+    return modelAndView;
+  }
+
+  @PostMapping("/{clientId}/cartoes")
+  public String addNewCard(@PathVariable Long clientId, @ModelAttribute("creditCard") CreditCard novoCartao) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    client.getCreditCards().add(novoCartao);
+
+    clientRepository.save(client);
+
+    return "redirect:/clientes/" + clientId + "/cartoes";
+  }
+
+  @GetMapping("/{clientId}/cartoes/{cardId}")
+  public ModelAndView loadCardEditPage(@PathVariable Long clientId, @PathVariable Long cardId) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    CreditCard creditCard = client.getCreditCards().stream()
+        .filter(card -> card.getId().equals(cardId))
+        .findFirst()
+        .orElseThrow(() -> new EntityNotFoundException("Cartão não encontrado com id: " + cardId));
+
+    ModelAndView modelAndView = new ModelAndView("/client/credit-card/credit-card-edit");
+    modelAndView.addObject("creditCard", creditCard);
+    modelAndView.addObject("cardBrands", cardBrandRepository.findAll());
+    modelAndView.addObject("clientId", clientId); // Passa o clientId para a view
+
+    return modelAndView;
+  }
+
+  @PutMapping("/{clientId}/cartoes/{cardId}")
+  public String updateCard(@PathVariable Long clientId, @PathVariable Long cardId, @ModelAttribute("creditCard") CreditCard creditCardAtualizado) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    CreditCard creditCardExistente = client.getCreditCards().stream()
+        .filter(card -> card.getId().equals(cardId))
+        .findFirst()
+        .orElseThrow(() -> new EntityNotFoundException("Cartão não encontrado com id: " + cardId));
+
+    creditCardExistente.setNumber(creditCardAtualizado.getNumber());
+    creditCardExistente.setCardholderName(creditCardAtualizado.getCardholderName());
+    creditCardExistente.setBrand(creditCardAtualizado.getBrand());
+    creditCardExistente.setSecurityCode(creditCardAtualizado.getSecurityCode());
+
+    clientRepository.save(client);
+
+    return "redirect:/clientes/" + clientId + "/cartoes";
+  }
+
+  @DeleteMapping("/{clientId}/cartoes/{cardId}")
+  public String deleteCard(@PathVariable Long clientId, @PathVariable Long cardId) {
+    CreditCard creditCard = creditCardRepository.findById(cardId)
+        .orElseThrow(() -> new EntityNotFoundException("Cartão não encontrado com id: " + cardId));
+
+    creditCardRepository.delete(creditCard);
+
+    return "redirect:/clientes/" + clientId + "/cartoes";
   }
 }

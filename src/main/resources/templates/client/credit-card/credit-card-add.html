@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestão de Cartões de Crédito</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.8.1/font/bootstrap-icons.min.css">
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<div class="container mt-5">
+  <h2>Gestão de Cartões de Crédito - Cliente: <span th:text="${client.fullName}"></span></h2>
+
+  <!-- Formulário para Adicionar Novo Cartão -->
+  <div class="card mb-4">
+    <div class="card-header">
+      <h5>Adicionar Novo Cartão de Crédito</h5>
+    </div>
+    <div class="card-body">
+      <form th:action="@{/clientes/{clientId}/cartoes(clientId=${client.id})}" method="post">
+
+      <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="cardNumber" class="form-label">Número do Cartão</label>
+            <input type="text" id="cardNumber" class="form-control" th:field="*{creditCard.number}" placeholder="0000 0000 0000 0000">
+            <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCard.number')}" th:errors="*{creditCard.number}"></div>
+          </div>
+          <div class="col-md-6">
+            <label for="cardholderName" class="form-label">Nome Impresso no Cartão</label>
+            <input type="text" id="cardholderName" class="form-control" th:field="*{creditCard.cardholderName}" placeholder="Nome completo">
+            <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCard.cardholderName')}" th:errors="*{creditCard.cardholderName}"></div>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <label for="cardBrand" class="form-label">Bandeira do Cartão</label>
+            <select id="cardBrand" class="form-select" th:field="*{creditCard.brand}">
+              <option value="">Selecione a bandeira</option>
+              <option th:each="brand : ${cardBrands}" th:value="${brand.id}" th:text="${brand.name}"></option>
+            </select>
+            <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCard.brand')}" th:errors="*{creditCard.brand}"></div>
+          </div>
+          <div class="col-md-4">
+            <label for="cardCVC" class="form-label">Código de Segurança (CVC)</label>
+            <input type="text" id="cardCVC" class="form-control" th:field="*{creditCard.securityCode}" placeholder="123">
+            <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCard.securityCode')}" th:errors="*{creditCard.securityCode}"></div>
+          </div>
+<!--          <div class="col-md-4">-->
+<!--            <label for="expiryDate" class="form-label">Data de Validade</label>-->
+<!--            <input type="text" id="expiryDate" class="form-control" th:field="*{creditCard.expiryDate}" placeholder="MM/AA">-->
+<!--            <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('creditCard.expiryDate')}" th:errors="*{creditCard.expiryDate}"></div>-->
+<!--          </div>-->
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <button type="submit" class="btn btn-primary w-100">Salvar Cartão</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Tabela de Cartões Cadastrados -->
+  <h5>Cartões de Crédito Cadastrados</h5>
+  <table class="table table-striped">
+    <thead>
+    <tr>
+      <th>Número do Cartão</th>
+      <th>Nome do Titular</th>
+      <th>Bandeira</th>
+      <th>CVC</th>
+<!--      <th>Validade</th>-->
+      <th>Ações</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr th:each="card : ${client.creditCards}">
+      <td th:text="${card.number}">0000 0000 0000 0000</td>
+      <td th:text="${card.cardholderName}">Nome do Titular</td>
+      <td th:text="${card.brand.name}">Bandeira</td>
+      <td th:text="${card.securityCode}">CVC</td>
+<!--      <td th:text="${card.expiryDate}">MM/AA</td>-->
+      <td>
+        <a href="#" class="btn btn-outline-primary btn-sm" th:href="@{/clientes/{clientId}/cartoes/{cardId}(clientId=${client.id}, cardId=${card.id})}">Editar</a>
+
+        <form th:action="@{/clientes/{clientId}/cartoes/{cardId}(clientId=${client.id}, cardId=${card.id})}" method="post" style="display:none;">
+          <input type="hidden" name="_method" value="delete" />
+          <button type="submit" id="delete-card-btn-${card.id}"></button>
+        </form>
+
+        <a href="#" class="btn btn-outline-danger btn-sm"
+           onclick="if(confirm('Tem certeza que deseja excluir este cartão?')) document.getElementById('delete-card-btn-${card.id}').click(); return false;">
+          Excluir
+        </a>
+
+      </td>
+    </tr>
+    </tbody>
+  </table>
+</div>
+
+<script>
+    // Script para máscaras de input, se necessário
+    $(document).ready(function () {
+        $('#cardNumber').mask('0000 0000 0000 0000');
+        $('#cardCVC').mask('000');
+        $('#expiryDate').mask('00/00');
+    });
+</script>
+
+</body>
+</html>
