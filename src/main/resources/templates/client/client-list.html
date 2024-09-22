@@ -89,7 +89,7 @@
             <!-- Link para adicionar um novo cartão -->
             <li><a class="dropdown-item" th:href="@{/clientes/{id}/cartoes(id=${client.id})}">Gerenciar Cartões</a></li>
             <!-- Link para adicionar um novo endereço -->
-            <li><a class="dropdown-item" th:href="@{/clientes}">Gerenciar Endereços</a></li>
+            <li><a class="dropdown-item" th:href="@{/clientes/{id}/enderecos(id=${client.id})}">Gerenciar Endereços</a></li>
             <li><a class="dropdown-item" th:href="@{/clientes}">Gerenciar Telefones</a></li>
           </ul>
         </div>

@@ -1,6 +1,5 @@
 package br.com.fatecmogi.lab_engenharia_software.model.entity;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
@@ -37,7 +36,7 @@ public class Address extends BaseEntity {
 
   @NotBlank(message = "O número do endereço é obrigatório")
   @Column(name = "address_number", nullable = false, length = 10)
-  private String addressNumber;
+  private String number;
 
   @NotBlank(message = "O bairro é obrigatório")
   @Column(name = "neighborhood", nullable = false, length = 255)

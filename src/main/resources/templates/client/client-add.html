@@ -145,8 +145,8 @@
 
     <div class="mb-3">
       <label for="number" class="form-label">Número</label>
-      <input type="text" id="number" class="form-control" th:field="*{addresses[0].addressNumber}" placeholder="Número">
-      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].addressNumber')}" th:errors="*{addresses[0].addressNumber}"></div>
+      <input type="text" id="number" class="form-control" th:field="*{addresses[0].number}" placeholder="Número">
+      <div class="invalid-feedback d-block" th:if="${#fields.hasErrors('addresses[0].number')}" th:errors="*{addresses[0].getNumber}"></div>
     </div>
 
     <div class="mb-3">

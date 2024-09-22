@@ -47,7 +47,7 @@
     <div class="card-body">
       <ul class="list-group">
         <li class="list-group-item" th:each="address : ${client.addresses}">
-          <strong th:text="${address.name}">Casa</strong>: <span th:text="${address.streetType}">Rua</span> <span th:text="${address.street}">Paulista</span>, <span th:text="${address.addressNumber}">123</span>, <span th:text="${address.neighborhood}">Centro</span> - <span th:text="${address.zipCode}">12345-678</span>, <span th:text="${address.city.name}">São Paulo</span>, <span th:text="${address.state.name}">SP</span>, <span th:text="${address.country.name}">Brasil</span>
+          <strong th:text="${address.name}">Casa</strong>: <span th:text="${address.streetType}">Rua</span> <span th:text="${address.street}">Paulista</span>, <span th:text="${address.getNumber}">123</span>, <span th:text="${address.neighborhood}">Centro</span> - <span th:text="${address.zipCode}">12345-678</span>, <span th:text="${address.city.name}">São Paulo</span>, <span th:text="${address.state.name}">SP</span>, <span th:text="${address.country.name}">Brasil</span>
         </li>
       </ul>
     </div>

@@ -23,6 +23,7 @@ public class ClientController {
   private final CreditCardRepository creditCardRepository;
   private final CardBrandRepository cardBrandRepository;
   private final ClientRepository clientRepository;
+  private final AddressRepository addressRepository;
 
   public ClientController(
       PhoneTypeRepository phoneTypeRepository,
@@ -31,7 +32,8 @@ public class ClientController {
       CountryRepository countryRepository,
       CreditCardRepository creditCardRepository,
       CardBrandRepository cardBrandRepository,
-      ClientRepository clientRepository
+      ClientRepository clientRepository,
+      AddressRepository addressRepository
   ) {
     this.phoneTypeRepository = phoneTypeRepository;
     this.genderRepository = genderRepository;
@@ -40,6 +42,7 @@ public class ClientController {
     this.creditCardRepository = creditCardRepository;
     this.cardBrandRepository = cardBrandRepository;
     this.clientRepository = clientRepository;
+    this.addressRepository = addressRepository;
   }
 
   @GetMapping("")
@@ -158,4 +161,95 @@ public class ClientController {
 
     return "redirect:/clientes/" + clientId + "/cartoes";
   }
+
+  @GetMapping("/{clientId}/enderecos")
+  public ModelAndView loadAddressListPage(@PathVariable Long clientId, Address address) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    ModelAndView modelAndView = new ModelAndView("/client/address/address-add");
+    modelAndView.addObject("residenceTypes", residenceTypeRepository.findAll());
+    modelAndView.addObject("countries", countryRepository.findAll());
+    modelAndView.addObject("client", client);
+    modelAndView.addObject("address", address);  // Objeto de endereço para o formulário
+    return modelAndView;
+  }
+
+  @PostMapping("/{clientId}/enderecos")
+  public ModelAndView addNewAddress(
+      @PathVariable Long clientId,
+      @Validated @ModelAttribute("address") Address novoEndereco,
+      BindingResult bindingResult
+  ) {
+    if (bindingResult.hasErrors()) {
+      return loadAddressListPage(clientId, novoEndereco);
+    }
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    client.getAddresses().add(novoEndereco);  // Adiciona o novo endereço à lista de endereços do cliente
+
+    clientRepository.save(client);  // Salva as alterações no repositório do cliente
+
+    return new ModelAndView("redirect:/clientes/" + clientId + "/enderecos");
+  }
+
+  @GetMapping("/{clientId}/enderecos/{addressId}")
+  public ModelAndView loadAddressEditPage(
+      @PathVariable Long clientId,
+      @PathVariable Long addressId
+  ) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    Address address = client.getAddresses().stream()
+        .filter(addr -> addr.getId().equals(addressId))
+        .findFirst()
+        .orElseThrow(() -> new EntityNotFoundException("Endereço não encontrado com id: " + addressId));
+
+    ModelAndView modelAndView = new ModelAndView("/client/address/address-edit");
+    modelAndView.addObject("address", address);
+    modelAndView.addObject("clientId", clientId);
+
+    return modelAndView;
+  }
+
+  @PutMapping("/{clientId}/enderecos/{addressId}")
+  public String updateAddress(
+      @PathVariable Long clientId,
+      @PathVariable Long addressId,
+      @ModelAttribute("address") Address addressAtualizado
+  ) {
+    Client client = clientRepository.findById(clientId)
+        .orElseThrow(() -> new EntityNotFoundException("Cliente não encontrado com id: " + clientId));
+
+    Address addressExistente = client.getAddresses().stream()
+        .filter(addr -> addr.getId().equals(addressId))
+        .findFirst()
+        .orElseThrow(() -> new EntityNotFoundException("Endereço não encontrado com id: " + addressId));
+
+    // Atualiza os campos do endereço existente
+    addressExistente.setStreet(addressAtualizado.getStreet());
+    addressExistente.setNeighborhood(addressAtualizado.getNeighborhood());
+    addressExistente.setCity(addressAtualizado.getCity());
+    addressExistente.setState(addressAtualizado.getState());
+    addressExistente.setZipCode(addressAtualizado.getZipCode());
+
+    clientRepository.save(client);  // Salva as alterações
+
+    return "redirect:/clientes/" + clientId + "/enderecos";
+  }
+
+  @GetMapping("/{clientId}/enderecos/{addressId}/excluir")
+  public String deleteAddress(
+      @PathVariable Long clientId,
+      @PathVariable Long addressId
+  ) {
+    Address address = addressRepository.findById(addressId)
+        .orElseThrow(() -> new EntityNotFoundException("Endereço não encontrado com id: " + addressId));
+
+    addressRepository.delete(address);
+    return "redirect:/clientes/" + clientId + "/enderecos";
+  }
+
 }
